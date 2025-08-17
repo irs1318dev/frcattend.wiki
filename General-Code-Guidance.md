@@ -1,0 +1,22 @@
+Much of this stuff is specified in the Google Python Style Guide (https://google.github.io/styleguide/pyguide.html)
+
+1. Only import modules or packages. For example:
+```python
+# BAD
+from textual.widgets import Label
+
+# GOOD
+from textual import widgets
+...
+my_label = widgets.Label("A Label!")
+```
+EXCEPTION: Python's typing module.
+
+2. Every module, method, and function gets a docstring.
+* First line of docstring is a one-line summary in imperative mode, ending with a period.
+* If additional lines needed, separate from first line with a blank line.
+
+3. Max line length is 88 characters. Almost no exceptions.
+EXCEPTION: Almost no exceptions. See Google Python Style Guide.
+
+
