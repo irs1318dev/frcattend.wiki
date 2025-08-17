@@ -4,3 +4,7 @@ Code style and best practices.
 * How to start IRSAttend in a development environment.
 * How to specify the database file location and read configuration settings.
 * How IRSAttend behaves when first started.
+### [[Textual Screens | Screens]]
+Define application screens.
+### [[Tasks | Tasks ]]
+Todo items
