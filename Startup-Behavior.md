@@ -21,7 +21,7 @@ attend -d attend2025.db -c configs/config2025.toml
 
 ### Config File
 * If the `-c` argument is NOT specified, the app looks for a TOML file named *irsattend.toml* in the current folder. If no file is found, the app uses default config settings, most of which are `None`.
-* If the `-c` argument IS specified, *irsattend.db* attempts to open the file specified after the `-c` argument and load it's settings.
+* If the `-c` argument IS specified, *irsattend.toml* attempts to open the file specified after the `-c` argument and load it's settings.
 
 ## Example Config File
 Default name is irsattend.toml
