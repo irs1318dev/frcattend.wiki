@@ -1,1 +1,1 @@
-[General Coding Guidance](General Code Guideance)
+[General Coding Guidance](General Code Guidance)
