@@ -12,8 +12,9 @@ my_label = widgets.Label("A Label!")
 ```
 EXCEPTION: Python's typing module.
 
-### 2. Every module, method, and function gets a docstring.
-* First line of docstring is a one-line summary in imperative mode, ending with a period.
+### 2. Every module, class, method, and function gets a docstring.
+* First line of docstring is a one-line summary, ending with a period.
+* Use imperative mode for first line in methods and functions.
 * If additional lines needed, separate from first line with a blank line.
 
 ### 3. Max line length is 88 characters. Almost no exceptions.
