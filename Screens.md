@@ -17,3 +17,7 @@ The first screen that's displayed on app startup. It doesn't do much right now (
 ### 3.  Attendance Data Screen
 * Review student and event attendance totals.
 
+## Related Python Modules
+* irsattend.main
+* Everything in irsattend.ui
+
