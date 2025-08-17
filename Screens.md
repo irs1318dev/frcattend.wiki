@@ -12,5 +12,8 @@ The first screen that's displayed on app startup. It doesn't do much right now (
 ### 2. Take-Attendance Screen
 * Open a webcamera window and record attendance based on identifying QR codes.
 * Show list of students who have signed in for current meeting.
+* A password is required to leave this screen.
 
-### 3.  
+### 3.  Attendance Data Screen
+* Review student and event attendance totals.
+
