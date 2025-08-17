@@ -1,3 +1,8 @@
+## Related Python Modules
+* irsattend.main
+* irsattend.config
+* irsattend.ui.intro_view
+
 ## Starting IRSAttend Application
 1. If not already done, run `uv sync` in the root repo folder to build the virtual environment.
 2. Activate the virual environment by running `.venv/Scripts/activate` (Windows) or `source .venv/bin/activate` (other OSs) from the root repo folder.
