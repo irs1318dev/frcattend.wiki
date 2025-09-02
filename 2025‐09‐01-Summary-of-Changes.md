@@ -19,6 +19,10 @@ Our architecture is an example of a 2-tiered architecture. Nowadays it seems lik
 IrsAttend no longer starts up in QR-scanning mode. Instead, the user sees a general-purpose navigation screen that allows them to choose a configuration file and choose or create a database file.
 
 ## Replaced Braille Camera View with OpenCV Window
+
 The OpenCV window requires less code, uses less resources, and is easier to maintain than the Braille window.
+
+## Google Style Guide Updates
+I like Python code to comply with the [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html). Mostly I just fixed the style-guide violations in the imports (see https://google.github.io/styleguide/pyguide.html#s2.2-imports).
 
  
