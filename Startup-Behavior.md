@@ -28,8 +28,8 @@ attend -d attend2025.db -c configs/config2025.toml
 * If the `-c` argument is NOT specified, the app looks for a TOML file named *irsattend.toml* in the current folder. If no file is found, the app uses default config settings, most of which are `None`.
 * If the `-c` argument IS specified, *irsattend.toml* attempts to open the file specified after the `-c` argument and load its settings.
 
-### Show Intro Screen.
-IRSAttend will show the introduction screen when it first starts up. See [[Screens | Screens]].
+### Show Main Screen.
+IRSAttend will request that the user enter a password then show the main screen when it first starts up. See [[Screens | Screens]].
 
 ## Example Config File
 Default name is irsattend.toml
