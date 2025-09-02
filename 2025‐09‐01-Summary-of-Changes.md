@@ -1,9 +1,9 @@
 ## General Restructuring
 I Arranged Python code modules into a *model* subpackage and a *view* subpackage.
 
-    * Model subpackage is for program logic that is independent of the user interface. Modules in the *model* folder don't import or refer to any Textual
+  * Model subpackage is for program logic that is independent of the user interface. Modules in the *model* folder don't import or refer to any Textual
       modules. In IrsAttend, model code connects to the database, runs SQL queries, generates QR codes, and emails QR codes to users.
-    * The view subpackage defines the user interface. Every bit of code that defines a UI widget or screen is part of the view.
+  * The view subpackage defines the user interface. Every bit of code that defines a UI widget or screen is part of the view.
 
 This approach has a couple benefits.
 1. The program's behavior is easier to understand. Even in Textual, user-interface code can get verbose. The application is hard to understand if tricky bits of program logic are embedded in a big pile of UI code. Putting the tricky bits that are not related to the UI in their own modules in the *model* section makes the program more readable.
