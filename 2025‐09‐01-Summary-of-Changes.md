@@ -17,10 +17,11 @@ Our architecture is an example of a 2-tiered architecture. Nowadays it seems lik
 * https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel
 
 ## Changed Student ID Format
+
 The student-id format is now <last-name>-<first-name>-<grad-year>-NNN where NNN is a randomly chosen 3-digit number.
-    * The risk of having duplicate student IDs (students with same first name, last name, and grad year) is already quite low. Adding a random 3-digit integer to the student-id practically eliminates the risk.
-    * Having a random number at the end of the student-id makes it harder for students to guess other student's IDs.
-    * We can still tell which ID goes with which student by looking at the ID.
+  * The risk of having duplicate student IDs (students with same first name, last name, and grad year) is already quite low. Adding a random 3-digit integer to the student-id practically eliminates the risk.
+  * Having a random number at the end of the student-id makes it harder for students to guess other student's IDs.
+  * We can still tell which ID goes with which student by looking at the ID.
 
 ## Added a Main Screen
 IrsAttend no longer starts up in QR-scanning mode. Instead, the user sees a general-purpose navigation screen that allows them to choose a configuration file and choose or create a database file.
