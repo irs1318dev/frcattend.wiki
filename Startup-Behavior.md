@@ -1,11 +1,11 @@
 ## Related Python Modules
-* irsattend.main
-* irsattend.config
-* irsattend.ui.intro_view
+* irsattend.__main__
+* irsattend.model.config
+* irsattend.view.main
 
 ## Starting IRSAttend Application
 1. If not already done, run `uv sync` in the root repo folder to build the virtual environment.
-2. Activate the virual environment by running `.venv/Scripts/activate` (Windows) or `source .venv/bin/activate` (other OSs) from the root repo folder.
+2. Activate the virtual environment by running `.venv/Scripts/activate` (Windows) or `source .venv/bin/activate` (other OSs) from the root repo folder.
 3. Run `attend` to run the attendance program. This works because of the [project.scripts] section in the pyproject.toml file.
 
 ## Specifying Database and Configuration File Locations
@@ -21,12 +21,12 @@ attend -d attend2025.db -c configs/config2025.toml
 
 ## Startup Behavior
 ### Database File
-* If the `-d` argument is NOT specified, the app looks for a database file named *irsattend.db* in the current folder. If no database file is found, the app creates a new empty database file named *irsattend.db* in the current folder.
+* If the `-d` argument is NOT specified, the app looks for a database file named *irsattend.db* in the current folder. If no database file is found, the user will need to select a database file on IrsAttend's main screen (main screen will show database as None).
 * If the `-d` argument IS specified, *irsattend.db* attempts to open the file specified after the `-d` argument.
 
 ### Config File
 * If the `-c` argument is NOT specified, the app looks for a TOML file named *irsattend.toml* in the current folder. If no file is found, the app uses default config settings, most of which are `None`.
-* If the `-c` argument IS specified, *irsattend.toml* attempts to open the file specified after the `-c` argument and load it's settings.
+* If the `-c` argument IS specified, *irsattend.toml* attempts to open the file specified after the `-c` argument and load its settings.
 
 ### Show Intro Screen.
 IRSAttend will show the introduction screen when it first starts up. See [[Screens | Screens]].
