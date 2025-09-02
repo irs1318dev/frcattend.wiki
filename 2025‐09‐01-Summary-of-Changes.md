@@ -1,5 +1,6 @@
 ## General Restructuring
 I Arranged Python code modules into a *model* subpackage and a *view* subpackage.
+
     * Model subpackage is for program logic that is independent of the user interface. Modules in the *model* folder don't import or refer to any Textual
       modules. In IrsAttend, model code connects to the database, runs SQL queries, generates QR codes, and emails QR codes to users.
     * The view subpackage defines the user interface. Every bit of code that defines a UI widget or screen is part of the view.
