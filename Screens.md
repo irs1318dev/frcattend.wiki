@@ -2,8 +2,8 @@ Textual apps can have multiple screens. See https://textual.textualize.io/guide/
 
 This page describes the screens available in IRSAttend and how they link to each other.
 
-### 1. Intro Screen
-The first screen that's displayed on app startup. It doesn't do much right now (just displays the config settings). In the future it should support these actions:
+### 1. Main Screen
+The first screen that's displayed on app startup.
 * Load a different config file.
 * Open a different database file or create a new database.
 * Switch to the take-attendance screen, which reads student QR codes and creates attendance records.
