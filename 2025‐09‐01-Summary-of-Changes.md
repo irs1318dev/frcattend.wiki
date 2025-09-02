@@ -10,8 +10,15 @@ This approach has a couple benefits.
 
 Our architecture is an example of a 2-tiered architecture. Nowadays it seems like 3-tiered architectures are more common. If we wanted to use a 3-tier architecture for IrsAttend, I would recommend model-view-viewmodel. But there's a steep learning curve required to understand what goes in the viewmodel tier and IrsAttend is simple enough that we just don't need the extra complexity.
 
-### Referenece
+### Architecture References
+
 * https://en.wikipedia.org/wiki/Multitier_architecture
 * https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel
+
+## Added a Main Screen
+IrsAttend no longer starts up in QR-scanning mode. Instead, the user sees a general-purpose navigation screen that allows them to choose a configuration file and choose or create a database file.
+
+## Replaced Braille Camera View with OpenCV Window
+The OpenCV window requires less code, uses less resources, and is easier to maintain than the Braille window.
 
  
